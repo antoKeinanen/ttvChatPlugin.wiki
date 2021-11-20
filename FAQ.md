@@ -5,4 +5,7 @@ A: Yes it should work. If any problems occur please try to whitelist these chara
 A: Most probably yes. Please go to issues tab and make a feature request.
 
 ## Q: Why aren't there any animated emotes?
-A: The way Minecraft is coded you can't add animated custom letters to game via texture packs. _Correct me if i'm wrong!_
+A: Minecraft is coded in a way that you can't add animated custom letters to game via texture packs. _Correct me if i'm wrong!_
+
+## Q: Why are the emotes so pixelated?
+A: Minecraft is coded in a way that allows me to add 20x20 pixel letters.
