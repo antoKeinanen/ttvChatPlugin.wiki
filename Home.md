@@ -1,1 +1,3 @@
-Welcome to the ttvChatPlugin wiki!
+# Wiki
+## Pages
+### [FAQ](https://github.com/antoKeinanen/ttvChatPlugin/wiki/FAQ)
