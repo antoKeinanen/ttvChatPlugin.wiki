@@ -11,3 +11,4 @@ A: Minecraft is coded in a way that you can't add animated custom letters to gam
 A: Minecraft is coded in a way that allows me to add 20x20 pixel letters.
 
 ## Q: What emotes does the plugin have?
+A: Please refer to emotes page [here](https://github.com/antoKeinanen/ttvChatPlugin/wiki/Emotes)
