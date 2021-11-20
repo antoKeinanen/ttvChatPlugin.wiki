@@ -9,3 +9,5 @@ A: Minecraft is coded in a way that you can't add animated custom letters to gam
 
 ## Q: Why are the emotes so pixelated?
 A: Minecraft is coded in a way that allows me to add 20x20 pixel letters.
+
+## Q: What emotes does the plugin have?
